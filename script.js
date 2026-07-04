@@ -1,5 +1,5 @@
 /* ----------------------------------------------------
-   CHETHAN ECHO - ELITE SOUND STREAMING SCRIPT
+   NISHI ECHO - ELITE SOUND STREAMING SCRIPT
    ---------------------------------------------------- */
 
 // --- 1. SEED-BASED RELATIONAL DATABASE ---
@@ -97,7 +97,7 @@ for (let i = 1; i <= 100; i++) {
 
 // 14 Curated Playlists
 const PLAYLISTS = [
-  { id: "pl-1", name: "Top Hits", desc: "The elite billboard charts on CHETHAN ECHO.", cover: "covers/cover10.jpg", songs: SONGS.filter((s, idx) => idx % 6 === 0).map(s => s.id) },
+  { id: "pl-1", name: "Top Hits", desc: "The elite billboard charts on NISHI ECHO.", cover: "covers/cover10.jpg", songs: SONGS.filter((s, idx) => idx % 6 === 0).map(s => s.id) },
   { id: "pl-2", name: "Night Drive", desc: "Driving cyberpunk synth beats for urban cruises.", cover: "covers/cover20.jpg", songs: SONGS.filter(s => s.genre === "Night Drive" || s.genre === "Synthwave").map(s => s.id) },
   { id: "pl-3", name: "Coding Beats", desc: "High-octane synth arrays to focus and write clean code.", cover: "covers/cover30.jpg", songs: SONGS.filter(s => s.genre === "Electronic" || s.genre === "Lo-Fi" || s.genre === "Synthwave").map(s => s.id) },
   { id: "pl-4", name: "Lo-Fi Study", desc: "Warm tape saturations and soft keys for deep study.", cover: "covers/cover40.jpg", songs: SONGS.filter(s => s.genre === "Lo-Fi").map(s => s.id) },
@@ -136,7 +136,7 @@ let state = {
 };
 
 function loadState() {
-  const local = localStorage.getItem('chethan_echo_state_v2');
+  const local = localStorage.getItem('nishi_echo_state_v2');
   if (local) {
     try {
       const parsed = JSON.parse(local);
@@ -161,7 +161,7 @@ function saveState() {
     eqBands: state.eqBands,
     currentTrackIndex: state.currentTrackIndex
   };
-  localStorage.setItem('chethan_echo_state_v2', JSON.stringify(safeState));
+  localStorage.setItem('nishi_echo_state_v2', JSON.stringify(safeState));
 }
 
 function applyAccentTheme(color) {
@@ -664,7 +664,7 @@ function generateLyrics(track) {
     { time: 20, text: "Driving coastal highways towards neon horizons" },
     { time: 27, text: "Where premium cybernetic energy rises" },
     { time: 34, text: "⚡ (Fat Sawtooth chord drop)" },
-    { time: 42, text: "CHETHAN ECHO, sound waves taking flight" },
+    { time: 42, text: "NISHI ECHO, sound waves taking flight" },
     { time: 49, text: "Glowing like a stellar constellation in the night" },
     { time: 56, text: "No speed limits now, just closing your eyes..." }
   ];
@@ -1153,7 +1153,7 @@ function renderPlaylistDetails(playlistId) {
           <span class="banner-type">Playlist</span>
           <h1 class="banner-title">${pl.name}</h1>
           <p class="banner-desc">${pl.desc}</p>
-          <div class="banner-stats">${plSongs.length} songs • Curated by CHETHAN ECHO</div>
+          <div class="banner-stats">${plSongs.length} songs • Curated by NISHI ECHO</div>
         </div>
       </div>
     </div>
@@ -2203,7 +2203,7 @@ function setupCarouselControls() {
 
 
 // --- 15. INITIALIZATION SEQUENCES ---
-function initCHETHANECHO() {
+function initNISHIECHO() {
   loadState();
   renderHomeGrids();
   buildGenreExploreGrid();
@@ -2236,7 +2236,7 @@ function initCHETHANECHO() {
   }, 2200);
 }
 
-window.addEventListener('DOMContentLoaded', initCHETHANECHO);
+window.addEventListener('DOMContentLoaded', initNISHIECHO);
 window.addEventListener('click', () => {
   if (audioCtx && audioCtx.state === 'suspended') {
     audioCtx.resume();

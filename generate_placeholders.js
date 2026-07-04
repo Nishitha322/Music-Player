@@ -48,7 +48,7 @@ function generateSVGCover(index) {
       <circle cx="200" cy="200" r="140" />
       <line x1="50" y1="50" x2="350" y2="350" />
     </g>
-    <text x="30" y="360" fill="white" font-family="'Outfit', sans-serif" font-weight="800" font-size="28" opacity="0.8">CHETHAN ECHO</text>
+    <text x="30" y="360" fill="white" font-family="'Outfit', sans-serif" font-weight="800" font-size="28" opacity="0.8">NISHI ECHO</text>
     <text x="30" y="320" fill="rgba(255,255,255,0.5)" font-family="sans-serif" font-size="16" letter-spacing="4">VOLUME ${index}</text>
   </svg>`;
 }
